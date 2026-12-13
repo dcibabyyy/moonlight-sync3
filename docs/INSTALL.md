@@ -2,6 +2,8 @@
 
 Do the parts in order. Each ends with something you can see.
 
+Only want **Moonlight**, to play your PC's games in the car? Skip part 3. Only want **syncmedia** on the PC? Do part 3 alone: its step 2 is for streaming.
+
 ## 1. Prepare the car, once
 
 Already have Custom Apps in your SYNC? Check that FMods Tools is version 3.5, then go to part 2.
@@ -56,9 +58,12 @@ Parked, engine on or ignition on. **Unplug your phone from USB.**
    ![Adding a PC in the car](images/add-a-pc.png)
 
 6. Tap **Pair**. The car shows four digits and waits for as long as you need.
+
+   ![The PIN in the car](images/moonlight-pair.png)
+
 7. On the PC, open <https://localhost:47990>, choose **PIN**, type the four digits and any name.
 
-You see: **syncmedia** in the car's list. Tap it.
+You see: your PC's list, with **syncmedia**, Steam Big Picture and Desktop. Tap one.
 
 ## 6. Full screen
 

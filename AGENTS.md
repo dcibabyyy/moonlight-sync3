@@ -20,9 +20,12 @@ Talk in short numbered steps, one action each, with what they should see. People
 
 ## Ask these first, all together
 
-1. Car model and year, and does SYNC already show **Custom Apps**? Is the screen the 8-inch one?
-2. First app: Stremio, or which other Windows program?
-3. Use it away from home too, or only on the home Wi-Fi?
+1. Both apps, only **Moonlight** in the car (games, Steam, the desktop), or only **syncmedia** on the PC?
+2. Car model and year, and does SYNC already show **Custom Apps**? Is the screen the 8-inch one?
+3. With syncmedia: is the first app Stremio, or which other Windows program?
+4. Use it away from home too, or only on the home Wi-Fi?
+
+Only Moonlight: do A1, A5, B, C and D, and they tap Desktop or Steam Big Picture at the end. Only syncmedia: do part A; A1, A4 and A5 are needed only to stream it.
 
 Skip what they already told you.
 

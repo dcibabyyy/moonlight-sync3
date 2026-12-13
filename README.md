@@ -1,15 +1,39 @@
-# Moonlight for SYNC 3, and syncmedia
+# Moonlight for SYNC 3 + syncmedia
 
-Your PC's films, YouTube and games on the stock screen of a Ford with **SYNC 3**, with touch. Over your home Wi-Fi, or anywhere through your phone's hotspot.
-
-![syncmedia's home screen at the car's size](docs/images/home.png)
-
-Two programs, which also work without each other:
+Your PC's games, films and YouTube on the stock screen of a Ford with **SYNC 3**, with touch. Over your home Wi-Fi, or anywhere through your phone's hotspot. Everything is in this one repository: the car's app, the PC's app, and the guide for both.
 
 | | What it is | Runs on |
 |---|---|---|
-| **[car/](car)** Moonlight for SYNC 3 | Receives the picture and sound that [Sunshine](https://github.com/LizardByte/Sunshine) sends from a PC, and sends your touches back. A native QNX program with a Custom Apps page. | The car's SYNC 3 |
-| **[pc/](pc)** syncmedia | A full-screen home for **Stremio** (or [an app of your choice](docs/YOUR-OWN-APP.md)), **Steam** and **YouTube without ads**, made for fingers and an 800x480 screen. It also looks good on a TV or a phone. | Windows 10 or 11 |
+| **[Moonlight for SYNC 3](car)** | A native [Moonlight](https://moonlight-stream.org) client. It plays **anything** your PC streams with [Sunshine](https://github.com/LizardByte/Sunshine): games, Steam Big Picture, the desktop, syncmedia. | The car's SYNC 3 |
+| **[syncmedia](pc)** | A full-screen home for **Stremio** (or [an app of your choice](docs/YOUR-OWN-APP.md)), **Steam** and **YouTube without ads**, made for fingers and a small screen. | Windows 10 or 11 |
+
+Use both together, or only one: Moonlight streams your games without syncmedia, and syncmedia also works on a TV or through Moonlight on a phone.
+
+## Moonlight, in the car
+
+![syncmedia playing in Moonlight's window on SYNC 3](docs/images/moonlight-playing.png)
+
+| Your PCs | What to play | Pairing, once |
+|---|---|---|
+| ![A list of PCs](docs/images/moonlight-pcs.png) | ![Desktop, Steam Big Picture, syncmedia and a game](docs/images/moonlight-apps.png) | ![A four-digit PIN](docs/images/moonlight-pair.png) |
+| **The menu while playing** | **Settings** | **Full screen, after a safety check** |
+| ![Keys, right click, stop](docs/images/moonlight-menu.png) | ![Quality, pictures a second, sound, full screen](docs/images/moonlight-settings.png) | ![The reverse camera check](docs/images/moonlight-camera.png) |
+
+Hardware video decoding, touch as a mouse, keyboard keys, home and away addresses, and no change to Ford's own files. Sound and USB gamepads are built in, but not confirmed in a car yet.
+
+## syncmedia, on the PC
+
+![syncmedia's home screen at dusk](docs/images/syncmedia-dusk.jpg)
+
+| YouTube without ads, with Back and Home for touch | Settings |
+|---|---|
+| ![A video with the two buttons at the top right](docs/images/syncmedia-youtube.jpg) | ![Backdrops, clock, sponsors, open with Windows](docs/images/syncmedia-settings.jpg) |
+
+The view follows the time of day: [dawn](docs/images/syncmedia-dawn.jpg), [day](docs/images/syncmedia-day.jpg), dusk and [night](docs/images/syncmedia-night.jpg).
+
+<sub>These are pictures of both apps running on a PC. The first one puts syncmedia's picture where the car draws it. Film: Big Buck Bunny, © Blender Foundation, CC BY 3.0.</sub>
+
+## Status
 
 > **Status: experimental, confirmed in one car**, a 2016 Ford Edge with SYNC 3.4. The install, the picture and touch work there. Sound, full screen with the reverse camera, gamepads, pairing from the car's own page and the newest version are **not confirmed in a car yet**. [STATUS](car/STATUS.md) lists what was seen and what was only tested on a PC.
 
@@ -33,12 +57,13 @@ Two programs, which also work without each other:
 
 ### Let an AI do it
 
-Claude Code, Codex, or any assistant that can run commands on your PC. Paste this and change the two choices:
+Claude Code, Codex, or any assistant that can run commands on your PC. Paste this and change the three choices:
 
 ```text
 Set up https://github.com/dcibabyyy/moonlight-sync3 for me on this Windows PC and in my car.
 Read AGENTS.md in that repository first and follow it exactly, step by step.
 
+Install: both                (or: only Moonlight in the car, or only syncmedia on the PC)
 My first app: Stremio        (or: the program I want instead, for example Kodi)
 Use away from home: yes      (or: no, only on my home Wi-Fi)
 

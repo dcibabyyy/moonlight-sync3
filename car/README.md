@@ -1,5 +1,7 @@
 # Moonlight for SYNC 3
 
+![syncmedia playing in Moonlight's window](../docs/images/moonlight-playing.png)
+
 Plays your PC's games on a Ford SYNC 3 screen (QNX 6.5, 800x480), streamed by
 [Sunshine](https://github.com/LizardByte/Sunshine). It is a Custom App (QML) and a native service; the
 Android app cannot run on SYNC 3, so this uses Moonlight's own protocol library instead.

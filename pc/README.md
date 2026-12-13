@@ -1,5 +1,7 @@
 # syncmedia
 
+![syncmedia's home screen](../docs/images/syncmedia-dusk.jpg)
+
 A full-screen home for Stremio (or [an app of your own](../docs/YOUR-OWN-APP.md)), Steam and YouTube without ads. Made for a couch, a controller and, through
 Sunshine and Moonlight, a car's 800x480 screen.
 
