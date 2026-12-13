@@ -1,0 +1,22 @@
+node_modules/
+release/
+download/
+pc/dist/
+car/dist/
+__pycache__/
+*.pyc
+
+# Never in here: a pairing opens somebody's PC, and the rest belongs to Ford, FMods, QNX or Apple.
+pair/
+*.pem
+*.p7b
+*.pk8
+*.key
+hosts.txt
+sunshine_state.json
+*-install.log
+SyncPlayIdentity/
+SyncPlayPair/
+*.so
+*.so.*
+*.a

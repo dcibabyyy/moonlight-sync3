@@ -1,0 +1,20 @@
+#!/usr/bin/python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Stand-in for the installer's own expressions only.
+import json,sys
+a=sys.argv[1:];v={};pos=[];e=False
+while a:
+    x=a.pop(0)
+    if x=='--arg': k=a.pop(0); v[k]=a.pop(0)
+    elif x=='-e': e=True
+    else: pos.append(x)
+try: d=json.load(open(pos[1]))
+except Exception: sys.exit(2)
+p=pos[0]
+if 'type == "array"' in p: sys.exit(0 if isinstance(d.get('apps'),list) else 1)
+if 'map(select' in p: d['apps']=[x for x in d['apps'] if x.get('appId')!=v['id']]
+else:
+    n=dict(appId=v['id'],appName=v['name'],appFile=v['file'],appIcon=v['icon'],appVersion=v['version'],appHideTitle=v['hide']=='true')
+    if any(x.get('appId')==v['id'] for x in d['apps']): d['apps']=[n if x.get('appId')==v['id'] else x for x in d['apps']]
+    else: d['apps'].append(n)
+json.dump(d,sys.stdout,indent=2)

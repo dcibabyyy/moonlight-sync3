@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.png binary
+*.jpg binary
+*.ico binary
+*.h264 binary
+car/third_party/** linguist-vendored
+pc/vendor/** linguist-vendored
+pc/src/components/liquid-glass/** linguist-vendored

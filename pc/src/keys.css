@@ -1,0 +1,14 @@
+@import '@fontsource-variable/hanken-grotesk';
+html, body { margin: 0; height: 100%; overflow: hidden; background: #0b0f17; user-select: none; }
+#keys { box-sizing: border-box; height: 100%; width: min(100vw, 330vh); margin: auto; padding: 3.4vh 2.6vh 4vh; display: flex; flex-direction: column; gap: 2.2vh; font-family: 'Hanken Grotesk Variable', sans-serif; }
+#keys div { flex: 1; display: flex; gap: 1.8vh; }
+button {
+  flex: 1 1 0; min-width: 0; padding: 0; display: grid; place-items: center; border: 0; border-radius: 3.4vh; outline: none; cursor: pointer; touch-action: none;
+  background: #222937; color: #f1f4f9; font: 500 9.4vh 'Hanken Grotesk Variable', sans-serif; transition: background .16s;
+}
+button[data-word] { background: #171d28; font-size: 7vh; color: #c9d1de; }
+button.strong { background: #e9eef7; color: #0d121b; font-weight: 600; }
+button[data-down] { background: #59657c; transition: none; }
+button.strong[data-down] { background: #b4c0d4; }
+svg { height: 10vh; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+@media (hover: hover) { button:hover:not([data-down]) { background: #2d3648; } button.strong:hover:not([data-down]) { background: #fff; } }
